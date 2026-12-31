@@ -42,7 +42,7 @@ class H(SimpleHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(out)
     def sid(self):
-        try: return SimpleCookie(self.headers.get("Cookie",""))["sid"].value
+        try: return dict(c.strip().partition("=")[::2] for c in self.headers.get("Cookie","").split(";"))["sid"]
         except Exception: return ""
     def user(self):
         s=SESSIONS.get(self.sid())
