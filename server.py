@@ -106,4 +106,4 @@ class H(SimpleHTTPRequestHandler):
         SESSIONS[s]=(u,time.time()+28800)
         self.reply(200,u,(s,28800))
 
-ThreadingHTTPServer(("0.0.0.0" if PUB else "127.0.0.1",int(os.environ.get("PORT",8000))),partial(H,directory=os.path.join(os.path.dirname(os.path.abspath(__file__)),"site"))).serve_forever()
+ThreadingHTTPServer(("0.0.0.0" if PUB else "127.0.0.1",int(os.environ.get("PORT",8000))),partial(H,directory=os.path.join(os.path.dirname(os.path.abspath(__file__)),"docs"))).serve_forever()
