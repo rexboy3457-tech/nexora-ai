@@ -219,7 +219,7 @@ nav .logo svg{width:28px;vertical-align:-7px;margin-right:8px}
 </style>
 <script>
 document.querySelector("#home .orb").insertAdjacentHTML("beforebegin",`<svg id="hud" viewBox="0 0 340 340" role="img" aria-label="NEXORA AI"><circle cx="170" cy="170" r="160" stroke-dasharray="4 9"/><circle class="r" cx="170" cy="170" r="145" stroke-width="8" stroke-dasharray="150 60 80 40"/><circle cx="170" cy="170" r="126" stroke-width="2" stroke-dasharray="200 30"/><circle class="r" cx="170" cy="170" r="112" stroke-width="1" stroke-dasharray="50 20"/><text x="170" y="166" fill="#fff" font-size="36">NEXORA</text><text x="170" y="214" fill="#ff2e4d" font-size="40">AI</text></svg>`);
-document.querySelector("nav .logo").insertAdjacentHTML("afterbegin",'<svg viewBox="55 25 130 180"><path d="M60 30L90 45V130Q90 160 120 165Q150 160 150 130V45L180 30V135Q180 180 120 200Q60 180 60 135Z" fill="#dfe1e8" stroke="#ff2e4d" stroke-width="6"/></svg>');
+document.querySelector("nav .logo").insertAdjacentHTML("afterbegin",'<svg viewBox="55 25 130 180"><path d="M60 30H92L148 130V30L180 45V200H148L92 100V200L60 185Z" fill="#dfe1e8" stroke="#ff2e4d" stroke-width="6"/></svg>');
 </script>
 <script>
 {
@@ -318,7 +318,7 @@ addEventListener("load",()=>{
 {
 const box=document.createElement("div");
 box.id="login";
-box.innerHTML='<svg class="lg" viewBox="55 25 130 180"><path d="M60 30L90 45V130Q90 160 120 165Q150 160 150 130V45L180 30V135Q180 180 120 200Q60 180 60 135Z" fill="#dfe1e8" stroke="#ff2e4d" stroke-width="6"/></svg><h2>NEXORA AI</h2><p>চালিয়ে যেতে Login করুন</p><div id="lbox"></div><button class="btn" id="gst" type="button">Guest হিসেবে চালিয়ে যান</button>';
+box.innerHTML='<svg class="lg" viewBox="55 25 130 180"><path d="M60 30H92L148 130V30L180 45V200H148L92 100V200L60 185Z" fill="#dfe1e8" stroke="#ff2e4d" stroke-width="6"/></svg><h2>NEXORA AI</h2><p>চালিয়ে যেতে Login করুন</p><div id="lbox"></div><button class="btn" id="gst" type="button">Guest হিসেবে চালিয়ে যান</button>';
 document.body.append(box);
 const lbox=document.getElementById("lbox"),g=document.getElementById("gbtn"),n=document.getElementById("gname");
 if(g)lbox.append(g);if(n)lbox.append(n);
