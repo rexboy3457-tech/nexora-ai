@@ -297,7 +297,7 @@ addEventListener("load",()=>{
     document.getElementById("gfake").onclick=()=>document.getElementById("gname").textContent="Google Client ID এখনো বসানো হয়নি।";
     return;
   }
-  google.accounts.id.initialize({client_id:CLIENT_ID,callback:r=>{
+  google.accounts.id.initialize({client_id:CLIENT_ID,callback:r=>{window.ultronLogin(r);
     try{
       const j=JSON.parse(decodeURIComponent(escape(atob(r.credential.split(".")[1].replace(/-/g,"+").replace(/_/g,"/")))));
       document.getElementById("gname").textContent="স্বাগতম, "+j.name;
